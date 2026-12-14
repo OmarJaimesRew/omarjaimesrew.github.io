@@ -304,3 +304,12 @@ a:hover{color:var(--accent-text)}a:focus-visible,button:focus-visible,summary:fo
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .avatar-text { margin: .7rem 0 1rem; padding: .1rem 0 .1rem 1rem; border-left: 2px solid var(--accent); }
 .avatar-text p:last-child { margin-bottom: 0; }
+
+.memoria-ccd-publicacion {
+  display: block;
+  width: min(100%, 34rem);
+  height: clamp(30rem, calc(125vw + 6rem), 51rem);
+  margin-top: .9rem;
+  border: 1px solid var(--rule);
+  background: white;
+}
